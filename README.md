@@ -11,6 +11,29 @@
 	<a href="https://github.com/Roden69/immich/contributors"><img src="https://img.shields.io/github/contributors/Roden69/immich?colorA=363a4f&colorB=a6da95&style=for-the-badge"></a>
 </p>
 
+<p align="center">
+	<img src="./assets/preview.webp"/>
+</p>
+
+## Previews
+
+<details>
+<summary>🌻 Latte</summary>
+<img src="./assets/latte.webp"/>
+</details>
+<details>
+<summary>🪴 Frappé</summary>
+<img src="./assets/frappe.webp"/>
+</details>
+<details>
+<summary>🌺 Macchiato</summary>
+<img src="./assets/macchiato.webp"/>
+</details>
+<details>
+<summary>🌿 Mocha</summary>
+<img src="./assets/mocha.webp"/>
+</details>
+
 ## Usage
 
 1. Pick a flavor from [`themes/`](./themes). `<flavor>.css` uses the Mauve accent, `<flavor>-<accent>.css` any other accent (flavors: `latte`, `frappe`, `macchiato`, `mocha`).

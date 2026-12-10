@@ -6,9 +6,9 @@
 </h3>
 
 <p align="center">
-	<a href="https://github.com/catppuccin/immich/stargazers"><img src="https://img.shields.io/github/stars/catppuccin/immich?colorA=363a4f&colorB=b7bdf8&style=for-the-badge"></a>
-	<a href="https://github.com/catppuccin/immich/issues"><img src="https://img.shields.io/github/issues/catppuccin/immich?colorA=363a4f&colorB=f5a97f&style=for-the-badge"></a>
-	<a href="https://github.com/catppuccin/immich/contributors"><img src="https://img.shields.io/github/contributors/catppuccin/immich?colorA=363a4f&colorB=a6da95&style=for-the-badge"></a>
+	<a href="https://github.com/Roden69/immich/stargazers"><img src="https://img.shields.io/github/stars/Roden69/immich?colorA=363a4f&colorB=b7bdf8&style=for-the-badge"></a>
+	<a href="https://github.com/Roden69/immich/issues"><img src="https://img.shields.io/github/issues/Roden69/immich?colorA=363a4f&colorB=f5a97f&style=for-the-badge"></a>
+	<a href="https://github.com/Roden69/immich/contributors"><img src="https://img.shields.io/github/contributors/Roden69/immich?colorA=363a4f&colorB=a6da95&style=for-the-badge"></a>
 </p>
 
 ## Usage
@@ -38,7 +38,7 @@ Edit `src/base.less` only; `themes/` is generated and must be committed (CI runs
 
 ## 💝 Thanks to
 
-- [Catppuccin](https://github.com/catppuccin)
+- [Roden69](https://github.com/Roden69)
 
 &nbsp;
 

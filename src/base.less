@@ -4,7 +4,7 @@
 //   light to dark for Latte and dark to light for the other flavors).
 // Colors are plain values (hex or var(--ctp-*)) so no Less color functions are used.
 
-@toast-panel: ~".dark .absolute.top-0.inset-e-0.flex.flex-col.items-end, .dark .absolute.top-0.right-0.flex.flex-col.items-end, .dark .items-end.justify-end.gap-2.p-4";
+@toast-panel: ~".dark .fixed.inset-e-0.flex.flex-col.items-end, .dark .fixed.right-0.flex.flex-col.items-end, .dark .absolute.inset-e-0.flex.flex-col.items-end, .dark .items-end.justify-end.gap-2.p-4";
 
 // Tinted shades for the 50/100/200 steps of a ramp: @color mixed into @base.
 .tint-ramp(@name, @color, @a, @b, @c) {
@@ -57,7 +57,8 @@ html.dark {
 // @immich/ui toasts use `bg-light text-dark dark:bg-<color>-100 dark:border-<color>-200`.
 // Light -100 ramps under the light `text-dark` are unreadable in dark mode, so the
 // 50/100/200 steps are darkened inside the toast panel. Several selectors are listed
-// because the panel moved from `right-0` to `inset-e-0` in @immich/ui 0.95.
+// because the panel changed between versions (`right-0` to `inset-e-0`, `absolute` to
+// `fixed`); Immich 3.4.2 renders `fixed inset-e-0 top-16 flex flex-col items-end ...`.
 @{toast-panel} {
   .tint-ramp(primary, @accent, 10%, 14%, 18%);
   .tint-ramp(success, @green, 10%, 14%, 18%);

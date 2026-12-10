@@ -33,8 +33,9 @@ html,
 html.dark {
   background-color: #1e1e2e !important;
 }
-.dark .absolute.top-0.inset-e-0.flex.flex-col.items-end,
-.dark .absolute.top-0.right-0.flex.flex-col.items-end,
+.dark .fixed.inset-e-0.flex.flex-col.items-end,
+.dark .fixed.right-0.flex.flex-col.items-end,
+.dark .absolute.inset-e-0.flex.flex-col.items-end,
 .dark .items-end.justify-end.gap-2.p-4 {
   --immich-ui-primary-50: color-mix(in srgb, #f2cdcd 10%, #1e1e2e);
   --immich-ui-primary-100: color-mix(in srgb, #f2cdcd 14%, #1e1e2e);

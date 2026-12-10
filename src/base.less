@@ -1,0 +1,90 @@
+// Globals injected by build.ts:
+//   @<color> and @<color>-rgb for every Catppuccin color,
+//   @accent and @accent-rgb, and @is-light (true for Latte).
+// Colors are plain values (hex or var(--ctp-*)) so no Less color functions are used.
+
+@toast-panel: ~".dark .absolute.top-0.inset-e-0.flex.flex-col.items-end, .dark .absolute.top-0.right-0.flex.flex-col.items-end, .dark .items-end.justify-end.gap-2.p-4";
+
+.neutrals-light() {
+  --color-neutral-50: @base;
+  --color-neutral-100: @mantle;
+  --color-neutral-200: @crust;
+  --color-neutral-300: @surface0;
+  --color-neutral-400: @surface1;
+  --color-neutral-500: @surface2;
+  --color-neutral-600: @overlay0;
+  --color-neutral-700: @overlay1;
+  --color-neutral-800: @overlay2;
+  --color-neutral-900: @subtext0;
+  --color-neutral-950: @subtext1;
+}
+
+.neutrals-dark() {
+  --color-neutral-50: @text;
+  --color-neutral-100: @subtext1;
+  --color-neutral-200: @subtext0;
+  --color-neutral-300: @overlay2;
+  --color-neutral-400: @overlay1;
+  --color-neutral-500: @overlay0;
+  --color-neutral-600: @surface2;
+  --color-neutral-700: @surface1;
+  --color-neutral-800: @surface0;
+  --color-neutral-900: @base;
+  --color-neutral-950: @crust;
+}
+
+// Tinted shades for the 50/100/200 steps of a ramp: @color mixed into @base.
+.tint-ramp(@name, @color, @a, @b, @c) {
+  --immich-ui-@{name}-50: color-mix(in srgb, @color @a, @base);
+  --immich-ui-@{name}-100: color-mix(in srgb, @color @b, @base);
+  --immich-ui-@{name}-200: color-mix(in srgb, @color @c, @base);
+}
+
+:root,
+:root.dark {
+  --immich-primary: @accent-rgb;
+  --immich-bg: @base-rgb;
+  --immich-fg: @text-rgb;
+  --immich-gray: @surface0-rgb;
+
+  --immich-dark-primary: @accent-rgb;
+  --immich-dark-bg: @base-rgb;
+  --immich-dark-fg: @text-rgb;
+  --immich-dark-gray: @surface0-rgb;
+
+  --immich-ui-primary-500: @accent;
+  --immich-ui-success-500: @green;
+  --immich-ui-danger-500: @red;
+  --immich-ui-warning-500: @yellow;
+  --immich-ui-info-500: @blue;
+
+  --immich-ui-dark: @text;
+  --immich-ui-light: @base;
+  --immich-ui-muted: @subtext0;
+  --immich-ui-gray: @surface1;
+
+  & when (@is-light = true) {
+    .neutrals-light();
+  }
+  & when (@is-light = false) {
+    .neutrals-dark();
+  }
+}
+
+html,
+html.dark {
+  background-color: @base !important;
+}
+
+// @immich/ui toasts use `bg-light text-dark dark:bg-<color>-100 dark:border-<color>-200`.
+// Light -100 ramps under the light `text-dark` are unreadable in dark mode, so the
+// 50/100/200 steps are darkened inside the toast panel. Several selectors are listed
+// because the panel moved from `right-0` to `inset-e-0` in @immich/ui 0.95.
+@{toast-panel} {
+  .tint-ramp(primary, @accent, 10%, 14%, 18%);
+  .tint-ramp(success, @green, 10%, 14%, 18%);
+  .tint-ramp(danger, @red, 10%, 14%, 18%);
+  .tint-ramp(warning, @yellow, 14%, 18%, 22%);
+  .tint-ramp(info, @blue, 10%, 14%, 18%);
+  .tint-ramp(light, @text, 8%, 12%, 16%);
+}

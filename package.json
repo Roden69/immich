@@ -1,0 +1,13 @@
+{
+  "name": "catppuccin-immich",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "bun run src/build.ts",
+    "check": "bun run src/build.ts && git diff --exit-code -- themes"
+  },
+  "dependencies": {
+    "@catppuccin/palette": "1.7.1",
+    "less": "4.2.2"
+  }
+}

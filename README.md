@@ -1,0 +1,51 @@
+<h3 align="center">
+	<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/logos/exports/1544x1544_circle.png" width="100" alt="Logo"/><br/>
+	<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/misc/transparent.png" height="30" width="0px"/>
+	Catppuccin for <a href="https://immich.app">Immich</a>
+	<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/misc/transparent.png" height="30" width="0px"/>
+</h3>
+
+<p align="center">
+	<a href="https://github.com/catppuccin/immich/stargazers"><img src="https://img.shields.io/github/stars/catppuccin/immich?colorA=363a4f&colorB=b7bdf8&style=for-the-badge"></a>
+	<a href="https://github.com/catppuccin/immich/issues"><img src="https://img.shields.io/github/issues/catppuccin/immich?colorA=363a4f&colorB=f5a97f&style=for-the-badge"></a>
+	<a href="https://github.com/catppuccin/immich/contributors"><img src="https://img.shields.io/github/contributors/catppuccin/immich?colorA=363a4f&colorB=a6da95&style=for-the-badge"></a>
+</p>
+
+## Usage
+
+1. Pick a flavor from [`themes/`](./themes). `<flavor>.css` uses the Mauve accent, `<flavor>-<accent>.css` any other accent (flavors: `latte`, `frappe`, `macchiato`, `mocha`).
+2. In Immich open **Administration** > **Settings** > **Theme Settings** > **Custom CSS**.
+3. Paste the contents of the file and save.
+
+The theme overrides the CSS variables of Immich and `@immich/ui`, so it works regardless of Immich's light/dark setting. Pick `latte` for a light and one of the other flavors for a dark look.
+
+## Userstyles
+
+`themes/variables-light.css` and `themes/variables-dark.css` contain the same theme with colors expressed as CSS variables: `--ctp-<color>`, `--ctp-<color>-rgb` (space separated channels, e.g. `30 30 46`) and `--ctp-accent` / `--ctp-accent-rgb`. A userstyle imports one of them and defines those variables for the chosen flavor. The `-light` file uses the light neutral ramp (for Latte), the `-dark` file the dark one.
+
+## Development
+
+```sh
+bun install
+bun run build   # regenerates themes/ from src/base.less
+```
+
+Edit `src/base.less` only; `themes/` is generated and must be committed (CI runs `bun run check`).
+
+## 💝 Thanks to
+
+- [Catppuccin](https://github.com/catppuccin)
+
+&nbsp;
+
+<p align="center">
+	<img src="https://raw.githubusercontent.com/catppuccin/catppuccin/main/assets/footers/gray0_ctp_on_line.svg?sanitize=true" />
+</p>
+
+<p align="center">
+	Copyright &copy; 2021-present <a href="https://github.com/catppuccin" target="_blank">Catppuccin Org</a>
+</p>
+
+<p align="center">
+	<a href="https://github.com/catppuccin/catppuccin/blob/main/LICENSE"><img src="https://img.shields.io/static/v1.svg?style=for-the-badge&label=License&message=MIT&logoColor=d9e0ee&colorA=363a4f&colorB=b7bdf8"/></a>
+</p>

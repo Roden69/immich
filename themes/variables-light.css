@@ -1,0 +1,57 @@
+:root,
+:root.dark {
+  --immich-primary: var(--ctp-accent-rgb);
+  --immich-bg: var(--ctp-base-rgb);
+  --immich-fg: var(--ctp-text-rgb);
+  --immich-gray: var(--ctp-surface0-rgb);
+  --immich-dark-primary: var(--ctp-accent-rgb);
+  --immich-dark-bg: var(--ctp-base-rgb);
+  --immich-dark-fg: var(--ctp-text-rgb);
+  --immich-dark-gray: var(--ctp-surface0-rgb);
+  --immich-ui-primary-500: var(--ctp-accent);
+  --immich-ui-success-500: var(--ctp-green);
+  --immich-ui-danger-500: var(--ctp-red);
+  --immich-ui-warning-500: var(--ctp-yellow);
+  --immich-ui-info-500: var(--ctp-blue);
+  --immich-ui-dark: var(--ctp-text);
+  --immich-ui-light: var(--ctp-base);
+  --immich-ui-muted: var(--ctp-subtext0);
+  --immich-ui-gray: var(--ctp-surface1);
+  --color-neutral-50: var(--ctp-base);
+  --color-neutral-100: var(--ctp-mantle);
+  --color-neutral-200: var(--ctp-crust);
+  --color-neutral-300: var(--ctp-surface0);
+  --color-neutral-400: var(--ctp-surface1);
+  --color-neutral-500: var(--ctp-surface2);
+  --color-neutral-600: var(--ctp-overlay0);
+  --color-neutral-700: var(--ctp-overlay1);
+  --color-neutral-800: var(--ctp-overlay2);
+  --color-neutral-900: var(--ctp-subtext0);
+  --color-neutral-950: var(--ctp-subtext1);
+}
+html,
+html.dark {
+  background-color: var(--ctp-base) !important;
+}
+.dark .absolute.top-0.inset-e-0.flex.flex-col.items-end,
+.dark .absolute.top-0.right-0.flex.flex-col.items-end,
+.dark .items-end.justify-end.gap-2.p-4 {
+  --immich-ui-primary-50: color-mix(in srgb, var(--ctp-accent) 10%, var(--ctp-base));
+  --immich-ui-primary-100: color-mix(in srgb, var(--ctp-accent) 14%, var(--ctp-base));
+  --immich-ui-primary-200: color-mix(in srgb, var(--ctp-accent) 18%, var(--ctp-base));
+  --immich-ui-success-50: color-mix(in srgb, var(--ctp-green) 10%, var(--ctp-base));
+  --immich-ui-success-100: color-mix(in srgb, var(--ctp-green) 14%, var(--ctp-base));
+  --immich-ui-success-200: color-mix(in srgb, var(--ctp-green) 18%, var(--ctp-base));
+  --immich-ui-danger-50: color-mix(in srgb, var(--ctp-red) 10%, var(--ctp-base));
+  --immich-ui-danger-100: color-mix(in srgb, var(--ctp-red) 14%, var(--ctp-base));
+  --immich-ui-danger-200: color-mix(in srgb, var(--ctp-red) 18%, var(--ctp-base));
+  --immich-ui-warning-50: color-mix(in srgb, var(--ctp-yellow) 14%, var(--ctp-base));
+  --immich-ui-warning-100: color-mix(in srgb, var(--ctp-yellow) 18%, var(--ctp-base));
+  --immich-ui-warning-200: color-mix(in srgb, var(--ctp-yellow) 22%, var(--ctp-base));
+  --immich-ui-info-50: color-mix(in srgb, var(--ctp-blue) 10%, var(--ctp-base));
+  --immich-ui-info-100: color-mix(in srgb, var(--ctp-blue) 14%, var(--ctp-base));
+  --immich-ui-info-200: color-mix(in srgb, var(--ctp-blue) 18%, var(--ctp-base));
+  --immich-ui-light-50: color-mix(in srgb, var(--ctp-text) 8%, var(--ctp-base));
+  --immich-ui-light-100: color-mix(in srgb, var(--ctp-text) 12%, var(--ctp-base));
+  --immich-ui-light-200: color-mix(in srgb, var(--ctp-text) 16%, var(--ctp-base));
+}

@@ -1,0 +1,57 @@
+:root,
+:root.dark {
+  --immich-primary: 4 165 229;
+  --immich-bg: 239 241 245;
+  --immich-fg: 76 79 105;
+  --immich-gray: 204 208 218;
+  --immich-dark-primary: 4 165 229;
+  --immich-dark-bg: 239 241 245;
+  --immich-dark-fg: 76 79 105;
+  --immich-dark-gray: 204 208 218;
+  --immich-ui-primary-500: #04a5e5;
+  --immich-ui-success-500: #40a02b;
+  --immich-ui-danger-500: #d20f39;
+  --immich-ui-warning-500: #df8e1d;
+  --immich-ui-info-500: #1e66f5;
+  --immich-ui-dark: #4c4f69;
+  --immich-ui-light: #eff1f5;
+  --immich-ui-muted: #6c6f85;
+  --immich-ui-gray: #bcc0cc;
+  --color-neutral-50: #eff1f5;
+  --color-neutral-100: #e6e9ef;
+  --color-neutral-200: #dce0e8;
+  --color-neutral-300: #ccd0da;
+  --color-neutral-400: #bcc0cc;
+  --color-neutral-500: #acb0be;
+  --color-neutral-600: #9ca0b0;
+  --color-neutral-700: #8c8fa1;
+  --color-neutral-800: #7c7f93;
+  --color-neutral-900: #6c6f85;
+  --color-neutral-950: #5c5f77;
+}
+html,
+html.dark {
+  background-color: #eff1f5 !important;
+}
+.dark .absolute.top-0.inset-e-0.flex.flex-col.items-end,
+.dark .absolute.top-0.right-0.flex.flex-col.items-end,
+.dark .items-end.justify-end.gap-2.p-4 {
+  --immich-ui-primary-50: color-mix(in srgb, #04a5e5 10%, #eff1f5);
+  --immich-ui-primary-100: color-mix(in srgb, #04a5e5 14%, #eff1f5);
+  --immich-ui-primary-200: color-mix(in srgb, #04a5e5 18%, #eff1f5);
+  --immich-ui-success-50: color-mix(in srgb, #40a02b 10%, #eff1f5);
+  --immich-ui-success-100: color-mix(in srgb, #40a02b 14%, #eff1f5);
+  --immich-ui-success-200: color-mix(in srgb, #40a02b 18%, #eff1f5);
+  --immich-ui-danger-50: color-mix(in srgb, #d20f39 10%, #eff1f5);
+  --immich-ui-danger-100: color-mix(in srgb, #d20f39 14%, #eff1f5);
+  --immich-ui-danger-200: color-mix(in srgb, #d20f39 18%, #eff1f5);
+  --immich-ui-warning-50: color-mix(in srgb, #df8e1d 14%, #eff1f5);
+  --immich-ui-warning-100: color-mix(in srgb, #df8e1d 18%, #eff1f5);
+  --immich-ui-warning-200: color-mix(in srgb, #df8e1d 22%, #eff1f5);
+  --immich-ui-info-50: color-mix(in srgb, #1e66f5 10%, #eff1f5);
+  --immich-ui-info-100: color-mix(in srgb, #1e66f5 14%, #eff1f5);
+  --immich-ui-info-200: color-mix(in srgb, #1e66f5 18%, #eff1f5);
+  --immich-ui-light-50: color-mix(in srgb, #4c4f69 8%, #eff1f5);
+  --immich-ui-light-100: color-mix(in srgb, #4c4f69 12%, #eff1f5);
+  --immich-ui-light-200: color-mix(in srgb, #4c4f69 16%, #eff1f5);
+}

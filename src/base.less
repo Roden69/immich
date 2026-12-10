@@ -1,37 +1,10 @@
 // Globals injected by build.ts:
 //   @<color> and @<color>-rgb for every Catppuccin color,
-//   @accent and @accent-rgb, and @is-light (true for Latte).
+//   @accent and @accent-rgb, and @neutral-<50..950> (the neutral ramp, which runs
+//   light to dark for Latte and dark to light for the other flavors).
 // Colors are plain values (hex or var(--ctp-*)) so no Less color functions are used.
 
 @toast-panel: ~".dark .absolute.top-0.inset-e-0.flex.flex-col.items-end, .dark .absolute.top-0.right-0.flex.flex-col.items-end, .dark .items-end.justify-end.gap-2.p-4";
-
-.neutrals-light() {
-  --color-neutral-50: @base;
-  --color-neutral-100: @mantle;
-  --color-neutral-200: @crust;
-  --color-neutral-300: @surface0;
-  --color-neutral-400: @surface1;
-  --color-neutral-500: @surface2;
-  --color-neutral-600: @overlay0;
-  --color-neutral-700: @overlay1;
-  --color-neutral-800: @overlay2;
-  --color-neutral-900: @subtext0;
-  --color-neutral-950: @subtext1;
-}
-
-.neutrals-dark() {
-  --color-neutral-50: @text;
-  --color-neutral-100: @subtext1;
-  --color-neutral-200: @subtext0;
-  --color-neutral-300: @overlay2;
-  --color-neutral-400: @overlay1;
-  --color-neutral-500: @overlay0;
-  --color-neutral-600: @surface2;
-  --color-neutral-700: @surface1;
-  --color-neutral-800: @surface0;
-  --color-neutral-900: @base;
-  --color-neutral-950: @crust;
-}
 
 // Tinted shades for the 50/100/200 steps of a ramp: @color mixed into @base.
 .tint-ramp(@name, @color, @a, @b, @c) {
@@ -63,12 +36,17 @@
   --immich-ui-muted: @subtext0;
   --immich-ui-gray: @surface1;
 
-  & when (@is-light = true) {
-    .neutrals-light();
-  }
-  & when (@is-light = false) {
-    .neutrals-dark();
-  }
+  --color-neutral-50: @neutral-50;
+  --color-neutral-100: @neutral-100;
+  --color-neutral-200: @neutral-200;
+  --color-neutral-300: @neutral-300;
+  --color-neutral-400: @neutral-400;
+  --color-neutral-500: @neutral-500;
+  --color-neutral-600: @neutral-600;
+  --color-neutral-700: @neutral-700;
+  --color-neutral-800: @neutral-800;
+  --color-neutral-900: @neutral-900;
+  --color-neutral-950: @neutral-950;
 }
 
 html,

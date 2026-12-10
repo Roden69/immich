@@ -21,7 +21,11 @@ The theme overrides the CSS variables of Immich and `@immich/ui`, so it works re
 
 ## Userstyles
 
-`themes/variables-light.css` and `themes/variables-dark.css` contain the same theme with colors expressed as CSS variables: `--ctp-<color>`, `--ctp-<color>-rgb` (space separated channels, e.g. `30 30 46`) and `--ctp-accent` / `--ctp-accent-rgb`. A userstyle imports one of them and defines those variables for the chosen flavor. The `-light` file uses the light neutral ramp (for Latte), the `-dark` file the dark one.
+`themes/variables.css` contains the same theme with colors expressed as CSS variables. A userstyle imports it and defines these variables for the chosen flavor:
+
+- `--ctp-<color>` for the palette colors used (hex) and `--ctp-accent`
+- `--ctp-base-rgb`, `--ctp-text-rgb`, `--ctp-surface0-rgb` and `--ctp-accent-rgb` (space separated channels, e.g. `30 30 46`)
+- `--ctp-neutral-50` to `--ctp-neutral-950`: the neutral ramp, running from `base` to `subtext1` for Latte and from `text` to `crust` for the other flavors
 
 ## Development
 

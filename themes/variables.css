@@ -17,17 +17,17 @@
   --immich-ui-light: var(--ctp-base);
   --immich-ui-muted: var(--ctp-subtext0);
   --immich-ui-gray: var(--ctp-surface1);
-  --color-neutral-50: var(--ctp-text);
-  --color-neutral-100: var(--ctp-subtext1);
-  --color-neutral-200: var(--ctp-subtext0);
-  --color-neutral-300: var(--ctp-overlay2);
-  --color-neutral-400: var(--ctp-overlay1);
-  --color-neutral-500: var(--ctp-overlay0);
-  --color-neutral-600: var(--ctp-surface2);
-  --color-neutral-700: var(--ctp-surface1);
-  --color-neutral-800: var(--ctp-surface0);
-  --color-neutral-900: var(--ctp-base);
-  --color-neutral-950: var(--ctp-crust);
+  --color-neutral-50: var(--ctp-neutral-50);
+  --color-neutral-100: var(--ctp-neutral-100);
+  --color-neutral-200: var(--ctp-neutral-200);
+  --color-neutral-300: var(--ctp-neutral-300);
+  --color-neutral-400: var(--ctp-neutral-400);
+  --color-neutral-500: var(--ctp-neutral-500);
+  --color-neutral-600: var(--ctp-neutral-600);
+  --color-neutral-700: var(--ctp-neutral-700);
+  --color-neutral-800: var(--ctp-neutral-800);
+  --color-neutral-900: var(--ctp-neutral-900);
+  --color-neutral-950: var(--ctp-neutral-950);
 }
 html,
 html.dark {
